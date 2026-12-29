@@ -1,0 +1,7 @@
+# Yalnizca sifreli dosyalar yayinlanir
+*
+!.gitignore
+!.nojekyll
+!CNAME
+!index.html
+!*.lisans
